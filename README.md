@@ -1,13 +1,15 @@
 # botseidank.com – Website
 
-Statische Website, keine Build-Schritte.
+Statische Website ohne Build-Schritt beim Veröffentlichen. Header, Footer und der Angebotsblock liegen einmal in `tools/partials/` und werden mit `python3 tools/layout.py` in die Seiten eingesetzt (nach Änderungen an den Bausteinen einmal ausführen).
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite im Aurora-Look (Palette „Violett bis Mint“): Selbsttest, Beispielwoche, Rechner, Bereiche „Heute/Danach“, Angebot in drei Stufen (`#angebot`), Über mich (`#ueber-mich`), Terminbuchung (`#erstgespraech`). Alte Adressen leiten weiter: Use-Case-Adressen nach `use-cases.html`, der Rest auf die passenden Abschnitte. |
-| `use-cases.html` | Frühere `index.html`. Zeigt nur noch die Use Cases (`#use-cases`, `#r-<slug>`-Detailseiten, `#speed-to-lead`) im bisherigen Look. `#start`, `#angebot`, `#erstgespraech` und `#ueber-mich` leiten auf `index.html` um. |
+| `index.html` | Startseite im Aurora-Look: Selbsttest, Beispielwoche, Rechner, Beispiele „Was alles von allein laufen kann“, Bereiche „Heute/Danach“, Angebot „Zwei Wege“ (`#angebot`, aus `tools/partials/angebot.html`), Über mich (`#ueber-mich`), Terminbuchung (`#erstgespraech`). Alte Adressen leiten weiter: Use-Case-Adressen nach `use-cases.html`, der Rest auf die passenden Abschnitte. |
+| `angebot.html` | Angebotsseite: derselbe Angebotsblock wie auf der Startseite, dazu „Was immer dabei ist“, Zahlungszeitpunkte, Preisvergleich und häufige Fragen. |
+| `use-cases.html` | Use Cases (`#use-cases`, `#r-<slug>`-Detailseiten, `#speed-to-lead`) und die sechs fertigen Systeme. `#start`, `#angebot`, `#erstgespraech` und `#ueber-mich` leiten auf die Startseite um. |
+| `bewertung/index.html` | Bewertungsseite `/bewertung/` mit Links zu den Bewertungsportalen. |
 | `ablauf-sprint.html` | 8-Wochen-Programm „Zeitfresser finden und abschaffen“ (6.000 €, zwei Raten nach Ergebnis) |
-| `lead-revenue-system.html` | Paket aus drei Systemen (9.900 € + 1.790 €/Monat) |
+| `lead-revenue-system.html` | Paket aus drei Systemen (9.900 € + 1.790 €/Monat, live in 12 Wochen) |
 | `leadblitz-60.html` | System: KI-Rückruf in 60 Sekunden (4.900 € + 790 €/Monat) |
 | `anrufwaechter.html` | System: KI-Telefonassistent (3.900 € + 590 €/Monat) |
 | `reaktivierung.html` | System: ReaktivierungsBlitz (2.900 € + optional 490 €/Monat) |
@@ -15,16 +17,21 @@ Statische Website, keine Build-Schritte.
 | `befund-brief.html` | System: Befund-Brief, Warteliste (4.900 € + 990 €/Monat) |
 
 ## Angebotslogik
-- **Schon eine Idee?** Umsetzung: Festpreis 2.900–4.900 € je nach Umfang, 7–14 Tage bis live. Alle Ideen und fertigen Systeme unter `#use-cases`.
-- **Noch keine Idee?** 8-Wochen-Programm: 6.000 € in zwei Raten.
+Maßgeblich ist `tools/partials/angebot.html`. Preise und Laufzeiten nur dort ändern und danach die übrigen Seiten prüfen.
+
+- **Weg 1, noch keine Idee:** 8-Wochen-Programm, 6.000 € in zwei Raten à 3.000 €, fällig erst bei Ergebnis. Zeitgarantie: mindestens 30 % weniger Zeitaufwand im vereinbarten Ablauf.
+- **Weg 2, schon eine Idee:** Paket nach Umfang, Festpreis steht nach dem Erstgespräch fest.
+  - Klein: 2.900 bis 3.900 €, läuft nach 4 Wochen.
+  - Mittel: 4.900 bis 6.900 €, läuft nach 6 Wochen.
+  - Groß: ab 9.900 €, läuft nach 8 bis 12 Wochen.
+- **Fertige Systeme:** je 2.900 bis 4.900 € Setup plus Betreuung, Preise in der Tabelle oben. Systeme für 2.900 und 3.900 € laufen nach 4 Wochen, Systeme für 4.900 € nach 6 Wochen.
 - **Danach:** Betreuung 490–990 €/Monat, monatlich kündbar.
 - **Versprechen (überall gleich):** 0 € vorab, erste Hälfte bei Go-Live, zweite Hälfte nach bestandenem Test mit echten Fällen, bei verfehlter Kennzahl Nacharbeit ohne Mehrkosten.
 
 ## Startseite
-- Angebotsleiter auf der Startseite: „Ein Zeitfresser weniger“ (2.900–3.900 €, 4 Wochen), „Der größte Zeitfresser, gefunden und abgeschafft“ (6.000 €, 8 Wochen), „Dein Vertrieb läuft von allein“ (9.900 € + 1.790 €/Monat, 12 Wochen). Achtung: Use Cases und Landingpages nennen noch die früheren Werte (ab 2.900 € bis 4.900 €, 7–14 Tage, 21 Tage).
 - Porträt: `assets/alina-frei.webp` (freigestellt) und `assets/alina-kontur.webp` (Maske für die Kontur, Farbe kommt aus dem CSS). `assets/alina.webp` ist das Original für das kleine Bild bei der Terminbuchung.
 - Die Beispielwoche ist ausgedacht und als Beispiel gekennzeichnet. Der Rechner rechnet nur mit den Eingaben des Besuchers.
-- Kalender-Look: Die Startseite setzt `window.AWA_CAL_UI` (helles Design), `assets/site.js` liest das. Ohne diese Angabe bleibt der Kalender dunkel wie auf den übrigen Seiten.
+- Kalender-Look: Startseite und Angebotsseite setzen `window.AWA_CAL_UI` (helles Design), `assets/site.js` liest das. Ohne diese Angabe bleibt der Kalender dunkel.
 
 ## Einstellungen
 - `assets/site.js` ganz oben (`AWA_CONFIG`): `GA_ID` (GA4, Format `G-…`), `ADS_ID` und `ADS_CONVERSION` (Google Ads), `CONVERSION_ON` (`click` oder `booking`), `CAL_LINK`.
