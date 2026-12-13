@@ -167,12 +167,12 @@ legend{font-size:.9em;font-weight:500;padding:0;margin-bottom:10px}
 
 /* Rechtliches */
 .legal-wrap{max-width:860px;padding-top:calc(var(--head) + clamp(40px,10vh,110px));padding-bottom:var(--sec-h)}
-.legal-wrap h1{margin-top:0}
+.legal-wrap h1{margin-top:0;hyphens:auto;overflow-wrap:break-word}
 .legal{margin-top:clamp(28px,5vh,48px);line-height:1.7;border-radius:30px;padding:clamp(22px,3.4vw,52px);background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.8)}
 .legal h2{font-size:var(--fs-h3);margin:1.6em 0 .5em}
 .legal h2:first-child{margin-top:0}
 .legal h3,.legal h4{font-size:1.15em;letter-spacing:-.02em;margin:1.4em 0 .4em}
-.legal p,.legal ul,.legal ol{margin:0 0 14px;color:var(--ink-3)}
+.legal p,.legal ul,.legal ol{margin:0 0 14px;color:var(--ink-3);max-width:64ch}
 .legal a{color:var(--acc);overflow-wrap:anywhere}
 .legal strong{color:var(--ink)}
 .paste{border:1px dashed color-mix(in srgb,var(--acc) 45%,transparent);border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;background:color-mix(in srgb,var(--acc) 5%,transparent)}

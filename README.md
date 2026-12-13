@@ -4,7 +4,7 @@ Statische Website ohne Build-Schritt beim Veröffentlichen. Header, Footer und d
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite im Aurora-Look: Selbsttest, Beispielwoche, Rechner, Beispiele „Was alles von allein laufen kann“, Bereiche „Heute/Danach“, Angebot „Zwei Wege“ (`#angebot`, aus `tools/partials/angebot.html`), Über mich (`#ueber-mich`), Terminbuchung (`#erstgespraech`). Alte Adressen leiten weiter: Use-Case-Adressen nach `use-cases.html`, der Rest auf die passenden Abschnitte. |
+| `index.html` | Startseite im Aurora-Look, aufgebaut entlang der BNI-Präsentation: Einstieg, sechs Sätze zum Antippen (`#check`), „So funktioniert es“ (`#so`), sechs Alltagsbeispiele mit Heute/Danach (`#wert`), Beispielwoche (`#woche`), „Was sich ändert“ (`#gewinn`), Arbeitsweise in fünf Schritten (`#ablauf`), Preise kompakt (`#angebot`, aus `tools/partials/angebot-kurz.html`), Über mich (`#ueber-mich`), häufige Fragen, Terminbuchung (`#erstgespraech`). Alte Adressen leiten weiter. |
 | `angebot.html` | Angebotsseite: derselbe Angebotsblock wie auf der Startseite, dazu „Was immer dabei ist“, Zahlungszeitpunkte, Preisvergleich und häufige Fragen. |
 | `use-cases.html` | Use Cases (`#use-cases`, `#r-<slug>`-Detailseiten, `#speed-to-lead`) und die sechs fertigen Systeme. `#start`, `#angebot`, `#erstgespraech` und `#ueber-mich` leiten auf die Startseite um. |
 | `bewertung/index.html` | Bewertungsseite `/bewertung/` mit Links zu den Bewertungsportalen. |
@@ -17,7 +17,7 @@ Statische Website ohne Build-Schritt beim Veröffentlichen. Header, Footer und d
 | `befund-brief.html` | System: Befund-Brief, Warteliste (4.900 € + 990 €/Monat) |
 
 ## Angebotslogik
-Maßgeblich ist `tools/partials/angebot.html`. Preise und Laufzeiten nur dort ändern und danach die übrigen Seiten prüfen.
+Preise und Laufzeiten stehen in zwei Bausteinen: ausführlich in `tools/partials/angebot.html` (Angebotsseite) und kompakt in `tools/partials/angebot-kurz.html` (Startseite). Beide zusammen ändern, `python3 tools/layout.py` ausführen und danach die übrigen Seiten prüfen (use-cases.html, ablauf-sprint.html, häufige Fragen).
 
 - **Weg 1, noch keine Idee:** 8-Wochen-Programm, 6.000 € in zwei Raten à 3.000 €, fällig erst bei Ergebnis. Zeitgarantie: mindestens 30 % weniger Zeitaufwand im vereinbarten Ablauf.
 - **Weg 2, schon eine Idee:** Paket nach Umfang, Festpreis steht nach dem Erstgespräch fest.
