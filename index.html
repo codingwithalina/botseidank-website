@@ -28,16 +28,16 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
 <meta property="og:image:height" content="1200">
 <meta property="og:url" content="https://www.botseidank.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/fonts.css?v=20261114f">
-<link rel="stylesheet" href="assets/aurora.css?v=20261213p">
-<link rel="stylesheet" href="assets/bausteine.css?v=20261213p">
+<link rel="stylesheet" href="assets/fonts.css?v=20261213s">
+<link rel="stylesheet" href="assets/aurora.css?v=20261213s">
+<link rel="stylesheet" href="assets/bausteine.css?v=20261213s">
 <link rel="stylesheet" href="assets/site.css">
 <style>
 /* Startseite: nur, was es hier gibt. Gemeinsames steht in assets/aurora.css */
 
 /* 1 Einstieg */
 .hero{min-height:min(100vh,940px);min-height:min(100svh,940px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,70px);align-items:center;padding:clamp(100px,14vh,150px) var(--gut) var(--sec-h)}
-.hero h1{letter-spacing:-.03em;line-height:.9}
+.hero h1{line-height:.95}
 .ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
 .ln>span{display:block;will-change:transform}
 .hero-b{margin-top:clamp(18px,3.2vh,36px)}
@@ -79,22 +79,22 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
 .muster span{border:1px solid var(--line);border-radius:999px;padding:.4em .9em;font-weight:600;color:var(--ink);white-space:nowrap}
 .lvl-w{margin-top:clamp(44px,8vh,96px);padding-top:clamp(24px,4vh,40px);border-top:1px solid var(--line)}
 .lvl{margin-top:clamp(18px,3vh,30px);display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,70px)}
-.lvl dt{font:700 clamp(19px,1.5vw,24px)/1.15 var(--f-d);letter-spacing:-.01em}
+.lvl dt{font:500 clamp(24px,1.9vw,30px)/1.1 var(--f-d);letter-spacing:0}
 .lvl dd{margin:.4em 0 0;color:var(--ink-3);max-width:24em}
 .lvl dd span{display:block;margin-top:.7em;color:var(--ink);font-weight:600}
 
 /* 3 Wann lohnt sich das */
 .drei{list-style:none;padding:0;margin-top:clamp(26px,5vh,52px);display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,70px)}
-.drei li{padding:.6em 0 0;border-top:3px solid var(--ink);font:700 clamp(26px,3vw,50px)/1.02 var(--f-d);letter-spacing:-.025em}
+.drei li{padding:.6em 0 0;border-top:3px solid var(--ink);font:500 clamp(26px,3vw,50px)/1.02 var(--f-d);letter-spacing:0}
 .chk{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.1vw,16px);margin-top:clamp(20px,3vh,32px)}
-.sym{appearance:none;text-align:left;cursor:pointer;border-radius:20px;padding:18px 18px 18px 56px;position:relative;font:600 clamp(17px,1.3vw,21px)/1.25 var(--f-d);letter-spacing:-.01em;transition:background-color .3s,color .3s,transform .3s cubic-bezier(.2,.8,.2,1)}
+.sym{appearance:none;text-align:left;cursor:pointer;border-radius:20px;padding:18px 18px 18px 56px;position:relative;font:500 clamp(16px,1.15vw,18px)/1.3 var(--f-t);transition:background-color .3s,color .3s,transform .3s cubic-bezier(.2,.8,.2,1)}
 .sym:hover{transform:translateY(-3px)}
 .sym::before{content:"";position:absolute;left:18px;top:50%;margin-top:-13px;width:26px;height:26px;border-radius:9px;border:2px solid var(--ink-2);display:grid;place-items:center;font:700 15px/1 var(--f-t);transition:background-color .2s,border-color .2s}
 .sym[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .sym[aria-pressed=true]::before{content:"✓";background:var(--hi);border-color:var(--hi);color:var(--ink)}
 .chk-r{margin-top:clamp(10px,1.1vw,16px);border-radius:20px;padding:16px 16px 16px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .chk-r p{font-size:1.08em;font-weight:600;max-width:36em}
-.chk-r b{font:800 1.5em/1 var(--f-d);letter-spacing:-.015em;color:var(--acc);margin-right:.3em}
+.chk-r b{font:400 1.5em/1 var(--f-d);letter-spacing:0;color:var(--acc);margin-right:.3em}
 
 /* 4 Woche */
 .week{height:100vh;height:100svh;overflow:hidden;margin-bottom:var(--sec-h);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px);padding:clamp(92px,12vh,116px) var(--gut) clamp(20px,4vh,44px)}
@@ -112,24 +112,24 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
 .bk.f{background:var(--bad-s);color:var(--bad-d);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--bad) 35%,transparent)}
 .bk.k{background:var(--ink);color:#fff}
 .tally{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:12px 6px 0;border-top:1px solid var(--line)}
-.tally b{font:800 clamp(34px,4vw,68px)/1 var(--f-d);letter-spacing:-.025em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tally b{font:400 clamp(34px,4vw,68px)/1 var(--f-d);letter-spacing:0;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tally>span{max-width:26em;text-align:right;color:var(--ink-2);font-size:.82em;line-height:1.35}
 .gain{margin-top:clamp(30px,6vh,60px);display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(24px,4vw,70px)}
 .gain div{padding:1.2em 0 1.4em;border-top:1px solid var(--line)}
-.gain dt{font:700 var(--fs-h3)/1.04 var(--f-d);letter-spacing:-.015em}
+.gain dt{font:500 var(--fs-h3)/1.04 var(--f-d);letter-spacing:0}
 .gain dd{margin:.5em 0 0;color:var(--ink-3);max-width:22em}
 
 /* 5 Arbeitsweise */
 .steps{list-style:none;padding:0;margin-top:clamp(30px,6vh,60px);display:grid;grid-template-columns:repeat(5,1fr);gap:0 clamp(18px,2.4vw,40px);counter-reset:s}
 .steps li{counter-increment:s;padding-top:1.1em;border-top:1px solid var(--line)}
-.steps li::before{content:counter(s);display:block;font:800 clamp(34px,3.6vw,60px)/1 var(--f-d);letter-spacing:-.03em;color:var(--acc);margin-bottom:.25em;font-variant-numeric:tabular-nums}
+.steps li::before{content:counter(s);display:block;font:400 clamp(34px,3.6vw,60px)/1 var(--f-d);letter-spacing:0;color:var(--acc);margin-bottom:.25em;font-variant-numeric:tabular-nums}
 .steps p{margin-top:.4em;color:var(--ink-3)}
 
 /* 6 Zwei Wege */
 .wege{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,24px);margin-top:clamp(30px,6vh,60px)}
 .weg{border-radius:30px;padding:clamp(22px,3vw,48px);display:flex;flex-direction:column;align-items:flex-start}
 .weg>p{margin-top:.8em;color:var(--ink-3);max-width:30em;font-size:1.06em}
-.weg>p.fakt{display:flex;flex-wrap:wrap;gap:.2em 1.2em;margin-top:1em;font:800 clamp(24px,2.4vw,40px)/1.1 var(--f-d);letter-spacing:-.025em;color:var(--ink)}
+.weg>p.fakt{display:flex;flex-wrap:wrap;gap:.2em 1.2em;margin-top:1em;font:400 clamp(24px,2.4vw,40px)/1.1 var(--f-d);letter-spacing:0;color:var(--ink)}
 .ideen{list-style:none;padding:0;margin:1.3em 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .ideen li{border:1px solid var(--line);border-radius:999px;padding:.5em .95em;font-weight:600;font-size:.95em;background:rgba(255,255,255,.6)}
 .weg .cta{margin-top:auto}
@@ -414,7 +414,7 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
 <script src="assets/vendor/gsap.min.js"></script>
 <script src="assets/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/vendor/lenis.min.js"></script>
-<script src="assets/aurora-gl.js?v=20261213p"></script>
+<script src="assets/aurora-gl.js?v=20261213s"></script>
 <script src="assets/site.js?v=20261114f"></script>
 <script>
 (function(){

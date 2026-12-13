@@ -1,6 +1,8 @@
 /* Schriften lokal gehostet (keine Verbindung zu Google Fonts) */
-@font-face{font-family:"Funnel Display";font-style:normal;font-display:swap;font-weight:300 800;src:url(fonts/funnel-display.woff2) format("woff2-variations"),url(fonts/funnel-display.woff2) format("woff2")}
-@font-face{font-family:"Funnel Sans";font-style:normal;font-display:swap;font-weight:300 800;src:url(fonts/funnel-sans.woff2) format("woff2-variations"),url(fonts/funnel-sans.woff2) format("woff2")}
-@font-face{font-family:"Funnel Sans";font-style:italic;font-display:swap;font-weight:300 800;src:url(fonts/funnel-sans-italic.woff2) format("woff2-variations"),url(fonts/funnel-sans-italic.woff2) format("woff2")}
+/* Überschriften: Alumni Sans (schmal). size-adjust gleicht die kleinere Mittellänge aus, damit sie neben dem Text nicht zu klein wirkt. */
+@font-face{font-family:"Alumni Sans";font-style:normal;font-display:swap;font-weight:100 900;size-adjust:107%;src:url(fonts/alumni-sans.woff2) format("woff2-variations"),url(fonts/alumni-sans.woff2) format("woff2")}
+/* Text: Albert Sans */
+@font-face{font-family:"Albert Sans";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/albert-sans.woff2) format("woff2-variations"),url(fonts/albert-sans.woff2) format("woff2")}
+@font-face{font-family:"Albert Sans";font-style:italic;font-display:swap;font-weight:100 900;src:url(fonts/albert-sans-italic.woff2) format("woff2-variations"),url(fonts/albert-sans-italic.woff2) format("woff2")}
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-display:swap;font-weight:400;src:url(fonts/ibm-plex-mono-400.woff2) format("woff2")}
 @font-face{font-family:"IBM Plex Mono";font-style:normal;font-display:swap;font-weight:500;src:url(fonts/ibm-plex-mono-500.woff2) format("woff2")}

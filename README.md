@@ -28,6 +28,9 @@ Die beiden Wege stehen ausführlich im Baustein `tools/partials/angebot.html` (A
 ## Farben
 Palette „Pastell“: Text `#241E4E`, Akzent `#3B5CC0`, Zeitfresser `#C93A70`, Hervorhebung auf dunklen Flächen `#F6C8DC` (`--hi`), Verlauf `#FBF6FB #BFDCFE #F2AEC8 #C3B0D8 #F6C8DC`. Die Farben stehen an vier Stellen und müssen zusammen geändert werden: `assets/aurora.css` (`:root` und `html`-Hintergrund), `assets/aurora-gl.js` (`COL`), Kalender-Design `AWA_CAL_UI` in `index.html` und `angebot.html`, `bewertung/index.html`. Danach die Versionsangabe `?v=` der Stildateien erhöhen.
 
+## Schriften
+Überschriften in Alumni Sans (schmal, Stärke 400 für H1 und große Zahlen, sonst 500, Laufweite 0), Text in Albert Sans, Etiketten in IBM Plex Mono. Alle Dateien liegen lokal in `assets/fonts/` (SIL Open Font License), eingebunden in `assets/fonts.css`; die Zuordnung steht in `assets/aurora.css` (`--f-d`, `--f-t`, `--f-m`) und noch einmal in `bewertung/index.html`. `size-adjust:107%` in `fonts.css` gleicht aus, dass Alumni Sans kleiner läuft. Das Logo ist eine eigene Zeichnung (`assets/logo.svg`) und hängt nicht an den Schriften.
+
 ## Startseite
 - Porträt: `assets/alina-frei.webp` (freigestellt) und `assets/alina-kontur.webp` (Maske für die Kontur, Farbe kommt aus dem CSS). `assets/alina.webp` ist das Original für das kleine Bild bei der Terminbuchung.
 - Die Beispielwoche ist ausgedacht und als Beispiel gekennzeichnet.
