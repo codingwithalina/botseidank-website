@@ -29,7 +29,7 @@
 .care strong small{font:400 .42em/1 var(--f-t);letter-spacing:0;color:var(--ink-2)}
 .slots{margin-top:clamp(10px,1.2vw,20px);border-radius:22px;padding:16px 16px 16px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--ink);color:#fff}
 .slots p{font-weight:600;font-size:1.05em}
-.slots .cta{background:var(--mint);color:var(--ink)}
+.slots .cta{background:var(--hi);color:var(--ink)}
 .slots .cta:hover{background:#fff}
 .pay{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,40px);margin-top:clamp(40px,8vh,84px);position:relative;padding-top:24px}
 .pay::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:3px;background:var(--line)}
@@ -71,7 +71,7 @@
 /* Für-wen-Zeile unter den Stufen-Überschriften und Zeitpunkte der Zahlung: Textschrift statt Mono-Label */
 .fit{font:600 1em/1.35 var(--f-t);color:var(--acc);margin-top:.35em}
 .of h3+.fit{margin-bottom:.2em}
-.pay .m{font:600 1rem/1.3 var(--f-t);letter-spacing:0;text-transform:none}
+.pay .m{font:600 1rem/1.3 var(--f-t);letter-spacing:0;text-transform:none;color:var(--ink-3)}
 
 /* Angebot: zwei Wege (8-Wochen-Programm oder Paket in drei Größen) */
 .ways{display:grid;gap:clamp(40px,7vh,80px);margin-top:clamp(30px,6vh,64px)}

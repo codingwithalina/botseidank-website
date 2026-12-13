@@ -25,6 +25,9 @@ Die beiden Wege stehen ausführlich im Baustein `tools/partials/angebot.html` (A
 - **Danach:** Betreuung 490–990 €/Monat, monatlich kündbar.
 - **Versprechen (überall gleich):** 0 € vorab, erste Hälfte bei Go-Live, zweite Hälfte nach bestandenem Test mit echten Fällen, bei verfehlter Kennzahl Nacharbeit ohne Mehrkosten.
 
+## Farben
+Palette „Pastell“: Text `#241E4E`, Akzent `#3B5CC0`, Zeitfresser `#C93A70`, Hervorhebung auf dunklen Flächen `#F6C8DC` (`--hi`), Verlauf `#FBF6FB #BFDCFE #F2AEC8 #C3B0D8 #F6C8DC`. Die Farben stehen an vier Stellen und müssen zusammen geändert werden: `assets/aurora.css` (`:root` und `html`-Hintergrund), `assets/aurora-gl.js` (`COL`), Kalender-Design `AWA_CAL_UI` in `index.html` und `angebot.html`, `bewertung/index.html`. Danach die Versionsangabe `?v=` der Stildateien erhöhen.
+
 ## Startseite
 - Porträt: `assets/alina-frei.webp` (freigestellt) und `assets/alina-kontur.webp` (Maske für die Kontur, Farbe kommt aus dem CSS). `assets/alina.webp` ist das Original für das kleine Bild bei der Terminbuchung.
 - Die Beispielwoche ist ausgedacht und als Beispiel gekennzeichnet.

@@ -2,9 +2,11 @@
    Eine Quelle für Farben, Schriften, Schriftgrößen, Abstände, Header und Footer.
    Seitenspezifisches steht in index.html (Startseite) bzw. assets/unterseite.css. */
 
-/* Palette „Violett bis Mint“, Schriften, Skala */
+/* Palette „Pastell“ (Text, Akzent, Zeitfresser, Hervorhebung auf dunklen Flächen), Schriften, Skala.
+   Dieselben Farben stehen noch in assets/aurora-gl.js (Verlauf), im Kalender-Design (index.html, angebot.html)
+   und in bewertung/index.html. */
 :root{
-  --ink:#2A0A52;--acc:#6234BC;--bad:#D8456B;--mint:#A5FCDF;
+  --ink:#241E4E;--acc:#3B5CC0;--bad:#C93A70;--hi:#F6C8DC;
   --ink-2:color-mix(in srgb,var(--ink) 80%,#fff);--ink-3:color-mix(in srgb,var(--ink) 86%,#fff);
   --line:color-mix(in srgb,var(--ink) 15%,transparent);
   --bad-s:color-mix(in srgb,var(--bad) 20%,#fff);--bad-t:color-mix(in srgb,var(--bad) 70%,#000);--bad-d:color-mix(in srgb,var(--bad) 62%,#000);
@@ -26,11 +28,11 @@
 }
 *{box-sizing:border-box;margin:0}
 /* Ruhiger Grund ohne WebGL; mit WebGL liegt die lebende Aurora (assets/aurora-gl.js) darüber */
-html{background:#CFF3EE radial-gradient(60% 50% at 18% 12%,#F1FFFA,transparent 70%),radial-gradient(55% 45% at 85% 30%,#A5FCDF,transparent 70%),radial-gradient(70% 60% at 30% 90%,#8ADEDD,transparent 70%),radial-gradient(50% 40% at 80% 85%,#A9C9EE,transparent 70%) fixed;-webkit-text-size-adjust:100%}
+html{background:#E6DCEE radial-gradient(60% 50% at 18% 12%,#FBF6FB,transparent 70%),radial-gradient(55% 45% at 85% 30%,#BFDCFE,transparent 70%),radial-gradient(70% 60% at 30% 90%,#F6C8DC,transparent 70%),radial-gradient(50% 40% at 80% 85%,#C3B0D8,transparent 70%) fixed;-webkit-text-size-adjust:100%}
 #gl{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
 body{font:400 clamp(16px,1.12vw,18.5px)/1.6 var(--f-t);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-::selection{background:var(--ink);color:var(--mint)}
+::selection{background:var(--ink);color:var(--hi)}
 html{caret-color:var(--acc);accent-color:var(--acc)}
 img{max-width:100%}
 button{font:inherit;color:inherit}
@@ -92,16 +94,16 @@ p,li{text-wrap:pretty}
 /* Footer: auf allen Seiten identisch, mit eigener Fläche */
 .site-ftr{background:var(--ink);color:#fff;padding:clamp(48px,9vh,96px) var(--gut) 34px;display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2.4fr));gap:clamp(28px,4vw,60px);font-size:.95em}
 .site-ftr .logo{background:#fff}
-.site-ftr p{color:color-mix(in srgb,var(--mint) 30%,#fff);max-width:24em;margin-top:1em}
+.site-ftr p{color:color-mix(in srgb,var(--hi) 30%,#fff);max-width:24em;margin-top:1em}
 .site-ftr nav,.site-ftr .f-col{display:flex;flex-direction:column;gap:.55em;align-items:flex-start}
-.site-ftr .m{color:var(--mint);margin-bottom:.3em}
+.site-ftr .m{color:var(--hi);margin-bottom:.3em}
 .site-ftr a{text-decoration:none;color:color-mix(in srgb,#fff 88%,var(--ink))}
-.site-ftr a:hover{color:var(--mint)}
-.site-ftr .f-bottom{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8em 2em;padding-top:1.4em;border-top:1px solid rgba(255,255,255,.16);color:color-mix(in srgb,var(--mint) 30%,#fff);font-size:.9em}
+.site-ftr a:hover{color:var(--hi)}
+.site-ftr .f-bottom{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8em 2em;padding-top:1.4em;border-top:1px solid rgba(255,255,255,.16);color:color-mix(in srgb,var(--hi) 30%,#fff);font-size:.9em}
 .site-ftr .f-bottom nav{flex-direction:row;flex-wrap:wrap;gap:0 1.5em}
 .site-ftr .f-bottom nav>*{padding-block:.55em}
 .site-ftr .consent-link{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
-.site-ftr .consent-link:hover{color:var(--mint)}
+.site-ftr .consent-link:hover{color:var(--hi)}
 @media (max-width:1000px){.site-ftr{grid-template-columns:1fr 1fr}.site-ftr>div:first-child{grid-column:1/-1}}
 @media (max-width:560px){.site-ftr{grid-template-columns:1fr}}
 

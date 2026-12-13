@@ -13,7 +13,7 @@ function oldHash(){var h=location.hash.slice(1);if(!h)return;
   if(M[h])history.replaceState(null,'','#'+M[h]);}
 oldHash();window.addEventListener('hashchange',oldHash);
 /* Kalender im hellen Look dieser Seite (wird von assets/site.js gelesen) */
-window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','cal-brand-emphasis':'#6234BC','cal-brand-text':'#FFFFFF','cal-bg':'#FFFFFF','cal-bg-muted':'#F6F4FB','cal-bg-subtle':'#EFEBF8','cal-bg-emphasis':'#E4DDF5','cal-border':'#DDD6EE','cal-border-subtle':'#E9E4F5','cal-border-booker':'#FFFFFF','cal-text':'#2A0A52','cal-text-emphasis':'#2A0A52','cal-text-subtle':'#6B5A8A','cal-text-muted':'#6B5A8A'}}};
+window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','cal-brand-emphasis':'#3B5CC0','cal-brand-text':'#FFFFFF','cal-bg':'#FFFFFF','cal-bg-muted':'#F6F5FB','cal-bg-subtle':'#EEEDF8','cal-bg-emphasis':'#E2E1F3','cal-border':'#D9D8EC','cal-border-subtle':'#E7E6F4','cal-border-booker':'#FFFFFF','cal-text':'#241E4E','cal-text-emphasis':'#241E4E','cal-text-subtle':'#5F5B82','cal-text-muted':'#5F5B82'}}};
 </script>
 <title>Bot sei Dank – KI-Automatisierung, bezahlt erst, wenn es läuft</title>
 <meta name="description" content="KI-Automatisierung für deinen Betrieb: Ich verbinde die Programme, die du schon nutzt, und automatisiere die Arbeit dazwischen. Festpreis, 0 € Vorkasse, bezahlt erst, wenn es läuft.">
@@ -29,8 +29,8 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','
 <meta property="og:url" content="https://www.botseidank.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/fonts.css?v=20261114f">
-<link rel="stylesheet" href="assets/aurora.css?v=2026111401">
-<link rel="stylesheet" href="assets/bausteine.css?v=20261114f">
+<link rel="stylesheet" href="assets/aurora.css?v=20261213p">
+<link rel="stylesheet" href="assets/bausteine.css?v=20261213p">
 <link rel="stylesheet" href="assets/site.css">
 <style>
 /* Startseite: nur, was es hier gibt. Gemeinsames steht in assets/aurora.css */
@@ -48,12 +48,12 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','
 .pclip{position:absolute;left:4%;right:4%;top:0;bottom:0;border-radius:0 0 36px 36px;overflow:hidden}
 .pclip>*{position:absolute;left:-4.35%;top:0;width:108.7%;max-width:none;height:100%}
 /* Kontur oben violett, damit sie über der Karte mit ihr verschmilzt (bewusst, trotz Impeccable-Hinweis) */
-.ol{background:linear-gradient(180deg,var(--acc) 0 13%,var(--mint) 23% 100%);-webkit-mask:url(assets/alina-kontur.webp) center/100% 100% no-repeat;mask:url(assets/alina-kontur.webp) center/100% 100% no-repeat}
+.ol{background:linear-gradient(180deg,var(--acc) 0 13%,var(--hi) 23% 100%);-webkit-mask:url(assets/alina-kontur.webp) center/100% 100% no-repeat;mask:url(assets/alina-kontur.webp) center/100% 100% no-repeat}
 .pclip img{display:block;object-fit:fill}
 .tag{position:absolute;border-radius:18px;padding:.7em 1em;font-size:.9em;line-height:1.3;white-space:nowrap;background:rgba(255,255,255,.86)}
 .tag b{display:block;font-weight:700}
 .tag span{color:var(--ink-2);font-size:.9em}
-.t1{left:-9%;bottom:7%}.t2{right:-4%;top:24%;font-weight:600}
+.t1{left:-9%;bottom:7%}
 
 /* 2 Was ist eine Automatisierung */
 .big{max-width:13em}
@@ -91,7 +91,7 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','
 .sym:hover{transform:translateY(-3px)}
 .sym::before{content:"";position:absolute;left:18px;top:50%;margin-top:-13px;width:26px;height:26px;border-radius:9px;border:2px solid var(--ink-2);display:grid;place-items:center;font:700 15px/1 var(--f-t);transition:background-color .2s,border-color .2s}
 .sym[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.sym[aria-pressed=true]::before{content:"✓";background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.sym[aria-pressed=true]::before{content:"✓";background:var(--hi);border-color:var(--hi);color:var(--ink)}
 .chk-r{margin-top:clamp(10px,1.1vw,16px);border-radius:20px;padding:16px 16px 16px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .chk-r p{font-size:1.08em;font-weight:600;max-width:36em}
 .chk-r b{font:800 1.5em/1 var(--f-d);letter-spacing:-.015em;color:var(--acc);margin-right:.3em}
@@ -144,7 +144,7 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','
 
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding-top:100px;gap:30px}
-  .pt{justify-self:center;width:82%}.t1{left:-9%}.t2{right:-9%}.tag{font-size:12.5px}
+  .pt{justify-self:center;width:82%}.t1{left:-9%}.tag{font-size:12.5px}
   .sw-b{padding:.75em .9em;font-size:.92em}
   .flow{grid-template-columns:1fr;padding:0 0 0 30px;gap:24px}
   .flow::before,.flow::after{left:4px;right:auto;top:6px;bottom:6px;width:3px;height:auto}
@@ -203,7 +203,6 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','
     <div class="pcard"></div>
     <div class="pclip"><div class="ol"></div><img src="assets/alina-frei.webp" alt="Porträt von Alina Nath" width="696" height="828"></div>
     <div class="tag glass t1"><b>Alina Nath</b><span>Geprüfte KI-Expertin, AI Netzwerk DACH</span></div>
-    <div class="tag glass t2">Du sprichst direkt mit mir</div>
   </div>
 </section>
 
@@ -410,7 +409,7 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#2A0A52','
 <script src="assets/vendor/gsap.min.js"></script>
 <script src="assets/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/vendor/lenis.min.js"></script>
-<script src="assets/aurora-gl.js?v=20261114f"></script>
+<script src="assets/aurora-gl.js?v=20261213p"></script>
 <script src="assets/site.js?v=20261114f"></script>
 <script>
 (function(){
@@ -464,7 +463,6 @@ const intro=[gsap.from('.kat',{opacity:0,y:16,duration:.7,delay:.05}),
 /* Absicherung: spätestens nach 2,6 s steht der Einstieg, auch wenn der Browser Animationen drosselt */
 setTimeout(()=>intro.forEach(t=>t.progress(1)),2600);
 gsap.to('.t1',{y:-10,duration:2.6,ease:'sine.inOut',repeat:-1,yoyo:true,delay:2.1});
-gsap.to('.t2',{y:10,duration:3.1,ease:'sine.inOut',repeat:-1,yoyo:true,delay:2.1});
 gsap.to('#pt',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
 
 /* 2 · Erklärung: erst der Weg von Hand, dann schaltet die Seite einmal selbst auf automatisch */

@@ -6,7 +6,7 @@
   if (!cv) { cv = document.createElement('canvas'); cv.id = 'gl'; cv.setAttribute('aria-hidden', 'true'); document.body.prepend(cv); }
   var gl = cv.getContext('webgl', { antialias: false, alpha: false, preserveDrawingBuffer: true });
   if (!gl) { cv.remove(); return; }
-  var COL = ['#F1FFFA', '#A5FCDF', '#6CBCE0', '#8ADEDD', '#A9A8E6'].map(function (h) { return [1, 3, 5].map(function (i) { return parseInt(h.slice(i, i + 2), 16) / 255; }); });
+  var COL = ['#FBF6FB', '#BFDCFE', '#F2AEC8', '#C3B0D8', '#F6C8DC'].map(function (h) { return [1, 3, 5].map(function (i) { return parseInt(h.slice(i, i + 2), 16) / 255; }); });
   var fs = 'precision highp float;uniform vec2 r;uniform float t;uniform vec2 m;uniform float s;uniform vec3 c0,c1,c2,c3,c4;' +
     'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}' +
     'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}' +
