@@ -6,7 +6,7 @@ Statische Website ohne Build-Schritt beim Veröffentlichen. Header, Footer und d
 |---|---|
 | `index.html` | Startseite im Aurora-Look, erklärt wie die BNI-Präsentation: Einstieg, „Was ist eine Automatisierung?“ mit Umschalter von Hand/automatisch und den drei Stufen (`#so`), „Wann lohnt sich das?“ mit sechs Sätzen zum Antippen (`#check`), Beispielwoche (`#woche`), sechs Vorteile (`#gewinn`), Arbeitsweise in fünf Schritten (`#ablauf`), zwei Wege mit Ideenliste (`#angebot`), Garantie und Zahlungszeitpunkte (`#garantie`), Über mich (`#ueber-mich`), häufige Fragen, Terminbuchung (`#erstgespraech`). Alte Adressen leiten weiter. |
 | `angebot.html` | Angebotsseite: beide Wege ausführlich (Baustein `tools/partials/angebot.html`), dazu „Was immer dabei ist“, Zahlungszeitpunkte, Vergleich mit den Alternativen und häufige Fragen. |
-| `use-cases.html` | Use Cases (`#use-cases`, `#r-<slug>`-Detailseiten, `#speed-to-lead`) und die sechs fertigen Systeme. `#start`, `#angebot`, `#erstgespraech` und `#ueber-mich` leiten auf die Startseite um. |
+| `use-cases.html` | Use Cases: 30 Beispiele, sortiert nach Aufgabe (fünf Bereiche, Daten im Skript als `GROUPS` und `REP`), ohne Preise und ohne Produktnamen. Ein Beispiel hat eine Detailseite (`#anfragen-in-minuten-beantworten`). Bereiche direkt anwählbar, z. B. `use-cases.html#buchhaltung`. `#start`, `#angebot`, `#erstgespraech` und `#ueber-mich` leiten auf die Startseite. |
 | `bewertung/index.html` | Bewertungsseite `/bewertung/` mit Links zu den Bewertungsportalen. |
 | `ablauf-sprint.html` | 8-Wochen-Programm „Zeitfresser finden und abschaffen“ (6.000 €, zwei Raten nach Ergebnis) |
 | `lead-revenue-system.html` | Paket aus drei Systemen (9.900 € + 1.790 €/Monat, live in 12 Wochen) |

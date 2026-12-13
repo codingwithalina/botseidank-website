@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- CCM19 Cookie-Banner (eRecht24): muss vor allen anderen Skripten stehen -->
 <script src="https://cloud.ccm19.de/app.js?apiKey=0bda8b43339c1f2779b3bedbccc632c569f4c03ea4905295&amp;domain=6adfb2474acea19522075c12&amp;v=20261026" referrerpolicy="origin"></script>
-<title>Use Cases – Alle Automatisierungen im Überblick | Bot sei Dank</title>
-<meta name="description" content="KI-Automatisierungen für Betriebe, die von Anfragen leben: schneller antworten, konsequent nachfassen, alte Kontakte zurückholen.">
+<title>Use Cases – Beispiele, was sich automatisieren lässt | Bot sei Dank</title>
+<meta name="description" content="Beispiele, was sich in deinem Betrieb automatisieren lässt, sortiert nach Aufgabe: Anfragen, E-Mails, Buchhaltung, Dokumente, Termine.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bot sei Dank">
 <meta property="og:title" content="Bot sei Dank">
-<meta property="og:description" content="KI-Automatisierungen für Betriebe, die von Anfragen leben: schneller antworten, konsequent nachfassen, alte Kontakte zurückholen.">
+<meta property="og:description" content="Beispiele, was sich in deinem Betrieb automatisieren lässt, sortiert nach Aufgabe: Anfragen, E-Mails, Buchhaltung, Dokumente, Termine.">
 <meta property="og:image" content="https://www.botseidank.com/assets/og.png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1200">
@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="assets/fonts.css?v=20261114f">
 <link rel="stylesheet" href="assets/aurora.css?v=20261213p">
 <style>
-/* Use Cases, Speed to Lead und generische Detailseite. Grundlage ist assets/aurora.css (Tokens, Überschriften, Kopf, Fuß). */
+/* Use Cases (Beispiele nach Aufgabe) und ein Beispiel im Detail. Grundlage ist assets/aurora.css (Tokens, Überschriften, Kopf, Fuß). */
 :root{
   /* Aurora-Palette aus assets/aurora.css, auf die Namen dieser Seite abgebildet */
   --paper:rgba(255,255,255,.56); --band:transparent; --band-fg:var(--ink); --band-2:var(--ink-2);
@@ -83,7 +83,7 @@ h3{font-size:var(--fs-h3);letter-spacing:-.015em;line-height:1.04}
 .sec-head>p{grid-column:8/13;min-width:0;color:var(--ink-2)}
 @media (max-width:900px){.sec-head>div:first-child,.sec-head>p{grid-column:1/-1}}
 
-/* Paketkarte Lead Revenue System */
+/* Breite Karte (derzeit unbenutzt) */
 .feature{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0;border-radius:var(--r);overflow:hidden;text-decoration:none;background:var(--paper);border:1px solid rgba(255,255,255,.8);color:var(--ink)}
 .feature .f-l{grid-column:1/8;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:18px;min-width:0}
 .feature .f-r{grid-column:8/13;display:grid;grid-template-rows:repeat(3,1fr);border-left:1px solid var(--line)}
@@ -130,11 +130,11 @@ h3{font-size:var(--fs-h3);letter-spacing:-.015em;line-height:1.04}
 .rgroup h2{margin-bottom:32px}
 .rgroup h2 small{margin-left:.4em;vertical-align:.35em;font:500 var(--fs-lead)/1 var(--f-m);color:var(--ink-2);letter-spacing:0}
 .rcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
-.rcard{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:var(--r);background:var(--paper-2);text-decoration:none;min-height:220px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
-.rcard:hover{transform:translateY(-4px)}
+.rcard{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:var(--r);background:var(--paper-2);text-decoration:none;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+a.rcard:hover{transform:translateY(-4px)}
 .rcard p{font-size:15px;color:var(--ink-2)}
 .rcard .more{margin-top:auto;font-weight:600;font-size:14px;display:flex;align-items:center;gap:8px}
-.rcard:hover .more{color:var(--acc)}
+a.rcard:hover .more{color:var(--acc)}
 
 /* Abschluss (Erstgespräch) */
 .band{background:var(--band);color:var(--band-fg)}
@@ -221,105 +221,37 @@ input[type=range]{width:100%;accent-color:var(--acc)}
   <section class="phero" style="padding-bottom:32px">
     <div class="wrap">
       <p class="crumb"><a href="/">Start</a><span>/</span><span>Use Cases</span></p>
-      <h1>Use Cases</h1>
-      <p class="lede">Alles, was ich für dich automatisieren kann, sortiert nach dem Ergebnis, das es dir bringt. Jede Idee wird als Umsetzung gebaut: individueller Festpreis, live ab 4&nbsp;Wochen, bezahlt erst, wenn es läuft.</p>
-      <div class="pills"><span class="pill">Individueller Festpreis</span><span class="pill">ab 4&nbsp;Wochen bis live</span><span class="pill">In deinen Tools</span><span class="pill">0&nbsp;€ Vorkasse</span></div>
+      <h1>Was sich automatisieren lässt</h1>
+      <p class="lede">Beispiele, sortiert nach Aufgabe. Jedes zeigt, was danach von allein läuft. Deine Aufgabe ist nicht dabei? Dann erzähl sie mir im Erstgespräch.</p>
     </div>
   </section>
 
-  <section class="sec" id="systeme" aria-labelledby="sys-h" style="padding-top:40px">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <h2 class="h2" id="sys-h">Sechs Systeme, die schon laufen</h2>
-        </div>
-        <p>Für Betriebe, bei denen der Engpass im Vertrieb liegt: Anfragen beantworten, nachfassen, alte Kontakte zurückholen. Jedes System hat eine eigene Seite mit Ablauf, Preis und Garantie.</p>
-      </div>
-      <a class="feature" href="lead-revenue-system.html">
-        <div class="f-l">
-          <h3>Jede Anfrage beantwortet. Jedes Angebot nachgefasst.</h3>
-          <p>Das Lead Revenue System verbindet LeadBlitz 60, ReaktivierungsBlitz und FollowUpHero, auf Wunsch mit Anrufwächter, zu einer Strecke von der ersten Anfrage bis zum Auftrag. Ich baue es in 12&nbsp;Wochen und betreibe es danach jeden Monat weiter.</p>
-          <p class="hl">Drei Systeme zum Paketpreis statt einzeln. Bezahlt erst, wenn es läuft.</p>
-          <span class="textlink" style="align-self:flex-start;margin-top:8px">Lead Revenue System ansehen</span>
-        </div>
-        <div class="f-r">
-          <div><strong>9.900&nbsp;€</strong><span>Setup, einmalig, drei Systeme</span></div>
-          <div><strong>1.790&nbsp;€</strong><span>pro Monat Betreuung</span></div>
-          <div><strong>12</strong><span>Wochen bis live</span></div>
-        </div>
-      </a>
-            <div class="ocards">
-        <a class="ocard" href="leadblitz-60.html">
-          <span class="o-main"><h3>LeadBlitz 60</h3><span class="o-short">KI-Rückruf in 60 Sekunden</span><span class="o-text">Jede neue Anfrage wird in unter 60 Sekunden angerufen: tagsüber von deinem Verkäufer, abends von der KI-Assistentin.</span></span>
-          <span class="o-g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8"/></svg><span><b>Leistungsgarantie:</b> 95 % der Anfragen mit Rückruf-Einwilligung werden in unter 60 Sekunden angerufen. Jeder protokollierte Verstoß: 10&nbsp;€ Gutschrift.</span></span>
-          <span class="o-price"><span class="o-big">4.900&nbsp;€</span><span class="o-m">Setup · dann 790&nbsp;€ / Monat</span></span>
-          <span class="o-go">System ansehen <i aria-hidden="true">→</i></span>
-        </a>
-        <a class="ocard" href="anrufwaechter.html">
-          <span class="o-main"><h3>Anrufwächter 24/7</h3><span class="o-short">KI-Telefonassistent</span><span class="o-text">Nimmt Anrufe an, wenn dein Team im Einsatz ist, bucht Termine und leitet Störungen an die Bereitschaft.</span></span>
-          <span class="o-g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8"/></svg><span><b>Vorgangsgarantie:</b> Jeder angenommene Anruf erzeugt in unter 2 Minuten einen CRM-Vorgang mit Zusammenfassung. Fehlt einer, bekommst du die Monatsgebühr zurück.</span></span>
-          <span class="o-price"><span class="o-big">3.900&nbsp;€</span><span class="o-m">Setup · dann 590&nbsp;€ / Monat</span></span>
-          <span class="o-go">System ansehen <i aria-hidden="true">→</i></span>
-        </a>
-        <a class="ocard" href="reaktivierung.html">
-          <span class="o-main"><h3>ReaktivierungsBlitz</h3><span class="o-short">Schlafende Kontakte zurückholen</span><span class="o-text">Alte Anfragen und stille Bestandskunden werden in vier Stufen angesprochen. Dein Vertrieb bekommt nur die Interessierten.</span></span>
-          <span class="o-g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8"/></svg><span><b>Ergebnisgarantie:</b> Mindestens 10 qualifizierte Gespräche in 60 Tagen, sonst arbeite ich ohne Mehrkosten nach, bis sie erreicht sind.</span></span>
-          <span class="o-price"><span class="o-big">2.900&nbsp;€</span><span class="o-m">Setup · optional 490&nbsp;€ / Monat</span></span>
-          <span class="o-go">System ansehen <i aria-hidden="true">→</i></span>
-        </a>
-        <a class="ocard" href="followup.html">
-          <span class="o-main"><h3>FollowUpHero</h3><span class="o-short">Agentisches Nachfassen</span><span class="o-text">Fasst offene Angebote nach, holt geplatzte Termine zurück und liefert montags die fünf wichtigsten Vorgänge.</span></span>
-          <span class="o-g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8"/></svg><span><b>Nachfassgarantie:</b> Kein offenes Angebot bleibt länger als 3 Werktage ohne Kontakt. Jede protokollierte Lücke: 10&nbsp;€ Gutschrift.</span></span>
-          <span class="o-price"><span class="o-big">3.900&nbsp;€</span><span class="o-m">Setup · dann 690&nbsp;€ / Monat</span></span>
-          <span class="o-go">System ansehen <i aria-hidden="true">→</i></span>
-        </a>
-        <a class="ocard wide" href="befund-brief.html">
-          <span class="o-main"><h3>Befund-Brief</h3><span class="o-short">Brief-Akquise mit KI-Befund</span><span class="o-text">Persönliche Briefe mit einem echten Befund je Empfänger, gedruckt und versendet ohne Handarbeit.</span></span>
-          <span class="o-g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8"/></svg><span><b>Antwortgarantie:</b> Mindestens 5 % Antwortquote je 300 Briefe. Sonst läuft der Betrieb kostenlos weiter, bis sie erreicht ist.</span></span>
-          <span class="o-price"><span class="o-big">4.900&nbsp;€</span><span class="o-m">Setup · dann 990&nbsp;€ / Monat</span></span>
-          <span class="o-go">Auf die Warteliste <i aria-hidden="true">→</i></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="ideen" aria-labelledby="ideen-h" style="padding-bottom:0">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:8px">
-        <div>
-          <h2 class="h2" id="ideen-h">Nach Ergebnis sortiert</h2>
-        </div>
-        <p>Jede Idee ist eine Umsetzung zum Festpreis. Der Preis ist individuell und steht nach dem Erstgespräch fest, vor dem Start.</p>
-      </div>
-    </div>
-  </section>
-  <div class="replist">
-  <div class="filter"><div class="wrap"><div class="chips" id="repFilter" role="group" aria-label="Nach Ergebnis filtern"></div></div></div>
+  <div class="replist" id="ideen">
+  <div class="filter"><div class="wrap"><div class="chips" id="repFilter" role="group" aria-label="Nach Aufgabe filtern"></div></div></div>
   <div class="wrap" id="repGroups" style="padding-bottom:96px"></div>
   </div>
 
   <section class="sec band" aria-labelledby="uc-cta">
     <div class="wrap offer">
       <div>
-        <h2 class="h2" id="uc-cta">Dann erzähl sie mir.</h2>
-        <p class="lede">Die Liste ist ein Startpunkt, kein Katalog. Wenn du weißt, welche Aufgabe automatisch laufen soll, schauen wir im Erstgespräch, wie das in deinen Tools aussieht.</p>
+        <h2 class="h2" id="uc-cta">Deine Aufgabe fehlt?</h2>
+        <p class="lede">Die Liste zeigt Beispiele, keinen Katalog. Wenn du weißt, welche Aufgabe von allein laufen soll, schauen wir im Erstgespräch, wie das mit deinen Programmen aussieht.</p>
       </div>
       <div>
-        <ul class="ticks"><li>Kostenlos und unverbindlich</li><li>Konkrete Einschätzung statt Standardpräsentation</li><li>Festpreis vor dem Start, bezahlt erst, wenn es läuft</li></ul>
+        <ul class="ticks"><li>Kostenlos und unverbindlich</li><li>Konkrete Einschätzung statt Standardpräsentation</li><li>Bezahlt erst, wenn es läuft</li></ul>
         <a class="btn btn-primary" href="/#erstgespraech" style="align-self:flex-start">Kostenloses Erstgespräch buchen <span class="arr">→</span></a>
       </div>
     </div>
   </section>
 </div>
 
-<!-- ═════════ SPEED TO LEAD (Detail-Vorlage) ═════════ -->
-<div class="page" data-page="speed-to-lead" hidden>
+<!-- ═════════ Beispiel im Detail: Anfragen in Minuten beantworten ═════════ -->
+<div class="page" data-page="anfragen-in-minuten-beantworten" hidden>
   <section class="phero">
     <div class="wrap">
-      <p class="crumb"><a href="/">Start</a><span>/</span><a href="#use-cases">Use Cases</a><span>/</span><span>Speed to Lead</span></p>
-      <h1>Speed to Lead</h1>
-      <p class="lede">Neue Leads bekommen innerhalb von Minuten eine passende Antwort, statt nach Tagen oder nie.</p>
-      <div class="pills"><span class="pill">Individueller Festpreis</span><span class="pill">ab 4&nbsp;Wochen bis live</span><span class="pill">0&nbsp;€ Vorkasse</span></div>
+      <p class="crumb"><a href="/">Start</a><span>/</span><a href="#use-cases">Use Cases</a><span>/</span><span>Anfragen in Minuten beantworten</span></p>
+      <h1>Anfragen in Minuten beantworten</h1>
+      <p class="lede">Jede neue Anfrage bekommt innerhalb von Minuten eine passende Antwort, statt nach Tagen oder nie.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="stl-ba">
@@ -345,26 +277,7 @@ input[type=range]{width:100%;accent-color:var(--acc)}
         <div class="step"><p style="color:var(--ink)">Innerhalb von Minuten geht eine Antwort raus, die zur Anfrageart passt.</p></div>
         <div class="step"><p style="color:var(--ink)">Wo sinnvoll, enthält sie direkt einen Terminlink.</p></div>
         <div class="step"><p style="color:var(--ink)">Parallel wird dein Team benachrichtigt, mit den Angaben aus der Anfrage.</p></div>
-        <div class="step"><p style="color:var(--ink)">Bleibt eine Reaktion aus, erinnert das System gestaffelt nach.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="sec" aria-labelledby="stl-calc">
-    <div class="wrap">
-      <h2 class="h2 mt-s" id="stl-calc" style="margin-bottom:40px">Rechne es für dich durch</h2>
-      <div class="calc">
-        <div class="in">
-          <div><h3>Was steckt in deinen bestehenden Kontakten?</h3><p style="color:var(--ink-2);margin-top:8px">Stell die Werte auf deinen Betrieb ein.</p></div>
-          <div class="field"><div class="top"><label for="c-k">Inaktive Kontakte in deiner Datenbank</label><output id="o-k">300 Kontakte</output></div><input type="range" id="c-k" min="50" max="5000" step="50" value="300"></div>
-          <div class="field"><div class="top"><label for="c-q">Davon reaktivierbar (geschätzt)</label><output id="o-q">8 %</output></div><input type="range" id="c-q" min="1" max="30" step="1" value="8"></div>
-          <div class="field"><div class="top"><label for="c-v">Durchschnittlicher Auftragswert</label><output id="o-v">2.000&nbsp;€</output></div><input type="range" id="c-v" min="100" max="50000" step="100" value="2000"></div>
-        </div>
-        <div class="out" aria-live="polite">
-          <span class="sub">Möglicher Mehr-Umsatz</span>
-          <div class="big" id="r-sum">48.000&nbsp;€</div>
-          <div class="row2"><strong id="r-n">24</strong><span class="sub">reaktivierte Kunden</span></div>
-          <p class="disc">Modellrechnung mit deinen eigenen Annahmen, kein Versprechen. Die tatsächliche Quote hängt von Datenqualität, Angebot und Ansprache ab.</p>
-        </div>
+        <div class="step"><p style="color:var(--ink)">Bleibt eine Reaktion aus, wird in Abständen freundlich erinnert.</p></div>
       </div>
     </div>
   </section>
@@ -380,7 +293,7 @@ input[type=range]{width:100%;accent-color:var(--acc)}
   </section>
   <section class="sec" aria-labelledby="stl-faq">
     <div class="wrap two">
-      <div><h2 class="h2" id="stl-faq">Häufige Fragen zu Speed to Lead</h2></div>
+      <div><h2 class="h2" id="stl-faq">Häufige Fragen</h2></div>
       <div class="faq" id="faqSTL"></div>
     </div>
   </section>
@@ -391,46 +304,9 @@ input[type=range]{width:100%;accent-color:var(--acc)}
         <p class="lede">Im kostenlosen Erstgespräch schauen wir uns deinen Fall konkret an, ohne Verkaufsdruck. Wenn es nicht passt, sage ich dir das.</p>
       </div>
       <div>
-        <ul class="ticks"><li>Individueller Festpreis, bezahlt erst, wenn es läuft</li><li>Konkrete Einschätzung statt Standardpräsentation</li><li>Du entscheidest danach in Ruhe</li></ul>
+        <ul class="ticks"><li>Bezahlt erst, wenn es läuft</li><li>Konkrete Einschätzung statt Standardpräsentation</li><li>Du entscheidest danach in Ruhe</li></ul>
         <a class="btn btn-primary" href="/#erstgespraech" style="align-self:flex-start">Kostenloses Erstgespräch buchen <span class="arr">→</span></a>
-        <a class="textlink" href="leadblitz-60.html" style="align-self:flex-start;color:var(--berry)">Als fertiges System: LeadBlitz 60 ansehen</a>
-        <a class="textlink" href="#use-cases" style="align-self:flex-start;color:var(--band-fg)">Zurück zu den Use Cases</a>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ═════════ Generische Detailseite (aus Use-Case-Daten) ═════════ -->
-<div class="page" data-page="detail" hidden>
-  <section class="phero">
-    <div class="wrap">
-      <p class="crumb"><a href="/">Start</a><span>/</span><a href="#use-cases">Use Cases</a><span>/</span><span id="d-crumb"></span></p>
-      <h1 id="d-title"></h1>
-      <p class="lede" id="d-text"></p>
-      <div class="pills"><span class="pill">Individueller Festpreis</span><span class="pill">ab 4&nbsp;Wochen bis live</span><span class="pill">0&nbsp;€ Vorkasse</span></div>
-    </div>
-  </section>
-  <section class="sec" aria-labelledby="d-how">
-    <div class="wrap">
-      <h2 class="h2 mt-s" id="d-how" style="margin-bottom:56px">Von der Idee bis live ab 4&nbsp;Wochen</h2>
-      <div class="steps">
-        <div class="step"><h3>Erstgespräch</h3><p>Wir klären, wie der Ablauf heute läuft, welche Tools beteiligt sind und was am Ende messbar besser sein soll.</p></div>
-        <div class="step"><h3>Festpreis</h3><p>Du bekommst einen festen Preis, bevor wir starten. Keine Anzahlung.</p></div>
-        <div class="step"><h3>Bauen und testen</h3><p>Ich setze die Automatisierung in deinen Tools um und teste sie mit echten Vorgängen.</p></div>
-        <div class="step"><h3>Übergabe, dann zahlen</h3><p>Einweisung und Doku. Erste Hälfte bei Go-Live, zweite Hälfte nach bestandenem Test.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="sec band">
-    <div class="wrap offer">
-      <div>
-        <h2 class="h2">Passt das zu deiner Situation?</h2>
-        <p class="lede">Im kostenlosen Erstgespräch schauen wir uns deinen Fall konkret an, ohne Verkaufsdruck. Wenn es nicht passt, sage ich dir das.</p>
-      </div>
-      <div>
-        <ul class="ticks"><li>Individueller Festpreis, bezahlt erst, wenn es läuft</li><li>Konkrete Einschätzung statt Standardpräsentation</li><li>Du entscheidest danach in Ruhe</li></ul>
-        <a class="btn btn-primary" href="/#erstgespraech" style="align-self:flex-start">Kostenloses Erstgespräch buchen <span class="arr">→</span></a>
-        <a class="textlink" href="#use-cases" style="align-self:flex-start;color:var(--band-fg)">Zurück zu den Use Cases</a>
+        <a class="textlink" href="#use-cases" style="align-self:flex-start;color:var(--band-fg)">Zurück zu allen Beispielen</a>
       </div>
     </div>
   </section>
@@ -452,14 +328,13 @@ input[type=range]{width:100%;accent-color:var(--acc)}
     <a href="/#ueber-mich">Über mich</a>
     <a href="/#erstgespraech">Erstgespräch</a>
   </nav>
-  <nav aria-label="Use Cases">
-    <span class="m">Use Cases</span>
-    <a href="lead-revenue-system.html">Lead Revenue System</a>
-    <a href="leadblitz-60.html">LeadBlitz 60</a>
-    <a href="anrufwaechter.html">Anrufwächter 24/7</a>
-    <a href="followup.html">FollowUpHero</a>
-    <a href="reaktivierung.html">ReaktivierungsBlitz</a>
-    <a href="befund-brief.html">Befund-Brief</a>
+  <nav aria-label="Beispiele">
+    <span class="m">Beispiele</span>
+    <a href="use-cases.html#vertrieb">Anfragen &amp; Vertrieb</a>
+    <a href="use-cases.html#neukunden">Neue Kunden gewinnen</a>
+    <a href="use-cases.html#service">E-Mails &amp; Kundenservice</a>
+    <a href="use-cases.html#buchhaltung">Buchhaltung &amp; Zahlen</a>
+    <a href="use-cases.html#ablaeufe">Dokumente, Termine &amp; Team</a>
   </nav>
   <div class="f-col">
     <span class="m">Kontakt</span>
@@ -487,42 +362,47 @@ var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var $ = function(s,r){return (r||document).querySelector(s)};
 var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 
-/* ── Daten (1:1 aus botseidank.com) ── */
+/* ── Beispiele, sortiert nach Aufgabe. g = Bereich, t = Aufgabe, d = was danach von allein läuft, s = eigene Detailseite (falls vorhanden) ── */
+var GROUPS = [{s:"vertrieb",n:"Anfragen & Vertrieb"},{s:"neukunden",n:"Neue Kunden gewinnen"},{s:"service",n:"E-Mails & Kundenservice"},{s:"buchhaltung",n:"Buchhaltung & Zahlen"},{s:"ablaeufe",n:"Dokumente, Termine & Team"}];
 var REP = [
- {g:"Mehr Umsatz aus bestehenden Kontakten", k:"Reaktivierungs-Rakete", t:"Alte Leads, neue Deals", d:"Inaktive CRM-Kontakte werden systematisch reaktiviert, aus Karteileichen wird wieder Umsatz.", s:"alte-leads-neue-deals"},
- {g:"Mehr Umsatz aus bestehenden Kontakten", k:"Lead-Nurturing", t:"Warmwerden-Werk", d:"Leads werden mit automatisierten Inhalten und E-Mails begleitet, bis sie wirklich kaufbereit sind.", s:"warmwerden-werk"},
- {g:"Mehr Umsatz aus bestehenden Kontakten", k:"Follow-ups & Angebote nachfassen", t:"Deal-Dranbleiber", d:"Automatische Angebots-Nachverfolgung und Follow-up-Sequenzen, damit kein Angebot mehr verstaubt.", s:"deal-dranbleiber"},
- {g:"Mehr Umsatz aus bestehenden Kontakten", k:"Bewertungen anfragen", t:"Review-Rakete", d:"Nach erfüllten Aufträgen wird automatisiert und passend nach Bewertungen gefragt, inklusive Antwort-Automatisierung.", s:"review-rakete"},
- {g:"Mehr Umsatz aus bestehenden Kontakten", k:"Up-/Cross-Selling", t:"Mehr-dran-Potenzial", d:"Bestehende Kunden bekommen zum richtigen Zeitpunkt passende Zusatzangebote vorgeschlagen, automatisiert statt zufällig.", s:"mehr-dran-potenzial"},
- {g:"Mehr Umsatz aus bestehenden Kontakten", k:"Sekunden statt Stunden", t:"Speed to Lead", d:"Neue Leads bekommen innerhalb von Minuten eine passende Antwort, statt nach Tagen oder nie.", s:"speed-to-lead"},
- {g:"Mehr gute neue Anfragen", k:"YouTube-Viewer → WhatsApp/Mail-Leads", t:"View zu Kontakt", d:"YouTube-Zuschauer werden automatisiert zu WhatsApp- oder E-Mail-Leads, statt nur Aufrufzahlen zu bleiben.", s:"view-zu-kontakt"},
- {g:"Mehr gute neue Anfragen", k:"QR-Mail-Optin", t:"Vortrags-Optin-Booster", d:"Ein QR-Code beim Vortrag verwandelt dein Publikum direkt in qualifizierte E-Mail-Kontakte.", s:"vortrags-optin-booster"},
- {g:"Mehr gute neue Anfragen", k:"Landingpage-Optimierung", t:"Landingpage-Lift", d:"Deine Landingpage wird systematisch auf Conversion optimiert, mehr Anfragen aus demselben Traffic.", s:"landingpage-lift"},
- {g:"Mehr gute neue Anfragen", k:"AdCopy Google & Meta", t:"Ad-Text-Turbo", d:"Werbetexte für Google und Meta werden automatisiert generiert und getestet, weniger Streuverlust, mehr Klicks, die konvertieren.", s:"ad-text-turbo"},
- {g:"Weniger Zeit in Mails & Support", k:"E-Mail-Workflows & Autoresponder", t:"Inbox ohne schlechtes Gewissen", d:"E-Mails werden automatisch kategorisiert, priorisiert und teilweise direkt beantwortet, dein Postfach wächst dir nicht mehr über den Kopf.", s:"inbox-ohne-schlechtes-gewissen"},
- {g:"Weniger Zeit in Mails & Support", k:"Support-Triage", t:"Ticket-Turbo", d:"Support-Anfragen werden automatisch eingeordnet und an die richtige Stelle weitergeleitet, keine verlorenen Tickets mehr.", s:"ticket-turbo"},
- {g:"Weniger Zeit in Mails & Support", k:"FAQ & Self-Service-Portal", t:"Antworten auf Abruf", d:"Häufige Fragen beantwortet ein Self-Service-Portal rund um die Uhr, dein Team wird nur bei echten Sonderfällen gebraucht.", s:"antworten-auf-abruf"},
- {g:"Weniger Zeit in Mails & Support", k:"KI-Chatbot", t:"Chat, der wirklich hilft", d:"Ein KI-Chatbot beantwortet Standardfragen sofort und übergibt nur qualifizierte Anfragen an dein Team.", s:"chat-der-wirklich-hilft"},
- {g:"Weniger Zeit in Mails & Support", k:"Bewertungen beantworten", t:"Antwort auf jeden Stern", d:"Kundenbewertungen werden automatisch und passend beantwortet, positiv wie kritisch, ohne dass du jede einzeln abarbeitest.", s:"antwort-auf-jeden-stern"},
- {g:"Zahlen & Finanzen im Griff", k:"Liquiditätsplanung", t:"Cashflow-Kristallkugel", d:"Deine Liquidität wird automatisch vorausberechnet, Engpässe siehst du, bevor sie zum Problem werden.", s:"cashflow-kristallkugel"},
- {g:"Zahlen & Finanzen im Griff", k:"Rechnungs-Automatisierung", t:"Rechnungs-Relax", d:"Rechnungen werden automatisch erstellt, verschickt und nachverfolgt, ohne manuelles Copy-Paste.", s:"rechnungs-relax"},
- {g:"Zahlen & Finanzen im Griff", k:"BWA-Auswertung", t:"Zahlen, die sprechen", d:"Deine betriebswirtschaftliche Auswertung wird automatisch aufbereitet und verständlich zusammengefasst.", s:"zahlen-die-sprechen"},
- {g:"Zahlen & Finanzen im Griff", k:"Dashboards", t:"Finanz-Cockpit", d:"Alle wichtigen Finanzkennzahlen laufen automatisch in einem Dashboard zusammen, auf einen Blick statt in fünf Excel-Tabellen.", s:"finanz-cockpit"},
- {g:"Zahlen & Finanzen im Griff", k:"Budgetplanung & Forecast", t:"Budget-Balance", d:"Budgetplanung und Forecast werden automatisiert aktualisiert, sobald sich deine Zahlen ändern.", s:"budget-balance"},
- {g:"Entlastetes Team & klare Abläufe", k:"Social-Media-Plan", t:"Post-Plan statt Post-Panik", d:"Dein Social-Media-Content wird automatisiert geplant und eingeteilt, Schluss mit der Last-Minute-Suche nach einem Post.", s:"post-plan-statt-post-panik"},
- {g:"Entlastetes Team & klare Abläufe", k:"Prozessdokumentation", t:"Prozess-Profi", d:"Wiederkehrende Abläufe werden automatisch dokumentiert, damit Wissen nicht nur in einem Kopf steckt.", s:"prozess-profi"},
- {g:"Entlastetes Team & klare Abläufe", k:"Projektplan aus Call", t:"Call zu Klarheit", d:"Aus einem Kundengespräch entsteht automatisch ein strukturierter Projektplan, ohne Nachtippen.", s:"call-zu-klarheit"},
- {g:"Entlastetes Team & klare Abläufe", k:"Kalender-/Termin-Automatisierung", t:"Termin-Tanz ohne Chaos", d:"Terminfindung und Kalenderabstimmung laufen automatisiert, kein Hin-und-Her mehr per E-Mail.", s:"termin-tanz-ohne-chaos"},
- {g:"Entlastetes Team & klare Abläufe", k:"CRM-Datenbereinigung", t:"Datenbank-Detox", d:"Dein CRM wird automatisiert von Dubletten und veralteten Kontakten befreit, saubere Daten statt Datenmüll.", s:"datenbank-detox"}
+ {g:"Anfragen & Vertrieb", t:"Neue Anfragen in Minuten beantworten", d:"Jede Anfrage bekommt innerhalb von Minuten eine passende Antwort, auch abends und am Wochenende.", s:"anfragen-in-minuten-beantworten"},
+ {g:"Anfragen & Vertrieb", t:"Anrufe annehmen, wenn niemand kann", d:"Ein Telefonassistent nimmt den Anruf an, klärt das Anliegen und bucht den Termin oder gibt es an dich weiter.", s:""},
+ {g:"Anfragen & Vertrieb", t:"Angebote nachfassen", d:"Offene Angebote werden freundlich nachgefasst, bis eine Antwort da ist. Kein Angebot verstaubt mehr.", s:""},
+ {g:"Anfragen & Vertrieb", t:"Alte Kontakte wieder ansprechen", d:"Frühere Interessenten und Kunden, die sich lange nicht gemeldet haben, bekommen eine persönliche Nachricht.", s:""},
+ {g:"Anfragen & Vertrieb", t:"Interessenten bis zur Entscheidung begleiten", d:"Wer noch nicht so weit ist, bekommt in passenden Abständen hilfreiche Informationen, bis er bereit ist.", s:""},
+ {g:"Anfragen & Vertrieb", t:"Bestandskunden passende Zusatzangebote machen", d:"Kunden bekommen zum richtigen Zeitpunkt ein Angebot, das zu ihrem letzten Auftrag passt.", s:""},
+ {g:"Anfragen & Vertrieb", t:"Nach Bewertungen fragen", d:"Nach jedem abgeschlossenen Auftrag geht eine freundliche Bitte um eine Bewertung raus.", s:""},
+ {g:"Neue Kunden gewinnen", t:"Aus Video-Zuschauern Kontakte machen", d:"Wer deine Videos sieht, kann sich mit einem Klick per WhatsApp oder E-Mail melden und steht in deiner Kundenliste.", s:""},
+ {g:"Neue Kunden gewinnen", t:"Kontakte bei Vorträgen einsammeln", d:"Ein QR-Code auf deiner Folie: Das Publikum trägt sich ein und bekommt automatisch deine Unterlagen.", s:""},
+ {g:"Neue Kunden gewinnen", t:"Die eigene Angebotsseite verbessern", d:"Deine Seite wird laufend ausgewertet und angepasst, damit aus denselben Besuchern mehr Anfragen werden.", s:""},
+ {g:"Neue Kunden gewinnen", t:"Anzeigentexte erstellen und testen", d:"Texte für Anzeigen bei Google und Meta werden vorbereitet und gegeneinander getestet.", s:""},
+ {g:"E-Mails & Kundenservice", t:"E-Mails vorsortieren und beantworten", d:"Dein Postfach wird sortiert, Wichtiges markiert, und für Standardfragen liegt ein Antwortentwurf bereit.", s:""},
+ {g:"E-Mails & Kundenservice", t:"Kundenanfragen an die richtige Stelle leiten", d:"Jede Anfrage wird eingeordnet und landet bei der Person, die sie lösen kann.", s:""},
+ {g:"E-Mails & Kundenservice", t:"Häufige Fragen rund um die Uhr beantworten", d:"Kunden finden Antworten auf häufige Fragen selbst. Dein Team wird nur bei Sonderfällen gebraucht.", s:""},
+ {g:"E-Mails & Kundenservice", t:"Fragen im Chat auf der Website beantworten", d:"Ein Chat beantwortet Standardfragen sofort und gibt alles andere mit den nötigen Angaben an dein Team.", s:""},
+ {g:"E-Mails & Kundenservice", t:"Auf Bewertungen antworten", d:"Jede Bewertung bekommt eine passende Antwort, ob Lob oder Kritik. Du gibst sie nur noch frei.", s:""},
+ {g:"Buchhaltung & Zahlen", t:"Rechnungen schreiben und nachhalten", d:"Rechnungen werden erstellt, verschickt und bei Verzug erinnert, ohne Kopieren von Hand.", s:""},
+ {g:"Buchhaltung & Zahlen", t:"Belege fürs Steuerbüro sammeln", d:"Rechnungen und Belege werden eingesammelt, ausgelesen und sortiert ans Steuerbüro übergeben.", s:""},
+ {g:"Buchhaltung & Zahlen", t:"Zahlungsfähigkeit vorausplanen", d:"Du siehst für die nächsten Wochen, was reinkommt und was rausgeht, bevor es eng wird.", s:""},
+ {g:"Buchhaltung & Zahlen", t:"Monatsauswertung verständlich aufbereiten", d:"Deine betriebswirtschaftliche Auswertung wird in klare Aussagen übersetzt.", s:""},
+ {g:"Buchhaltung & Zahlen", t:"Kennzahlen auf einen Blick", d:"Die wichtigsten Zahlen laufen automatisch an einer Stelle zusammen.", s:""},
+ {g:"Buchhaltung & Zahlen", t:"Budget und Prognose aktuell halten", d:"Planung und Prognose passen sich an, sobald sich deine Zahlen ändern.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Dokumente auslesen statt abtippen", d:"Daten aus Formularen, PDFs und Scans werden ausgelesen und dort eingetragen, wo du sie brauchst.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Termine abstimmen und erinnern", d:"Die Terminfindung läuft ohne Hin und Her per E-Mail, Erinnerungen gehen von allein raus.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Aus dem Kundengespräch einen Projektplan machen", d:"Nach dem Gespräch liegt ein Plan mit Aufgaben und Zuständigkeiten vor, ohne Nachtippen.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Neue Mitarbeiter und Kunden einarbeiten", d:"Zugänge, Unterlagen und die ersten Schritte werden automatisch vorbereitet und verschickt.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Abläufe dokumentieren", d:"Wiederkehrende Abläufe werden festgehalten, damit Wissen nicht nur in einem Kopf steckt.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Kundenliste sauber halten", d:"Doppelte und veraltete Kontakte werden gefunden und bereinigt.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Beiträge für soziale Medien planen", d:"Beiträge werden vorgeplant und zur richtigen Zeit veröffentlicht.", s:""},
+ {g:"Dokumente, Termine & Team", t:"Berichte, die montags fertig sind", d:"Wiederkehrende Berichte werden aus deinen Daten zusammengestellt und pünktlich verschickt.", s:""}
 ];
 var FAQ_STL = [
- {q:"Merkt der Interessent, dass die Antwort automatisch kommt?", a:"Wenn er genau hinschaut, ja, und das ist in Ordnung. Die Antwort nennt Ihr Unternehmen, bezieht sich auf die Anfrage und sagt, wie es weitergeht. Danach übernimmt ein Mensch."},
- {q:"Was, wenn die Anfrage ungewöhnlich ist?", a:"Dann bekommt der Interessent eine Eingangsbestätigung und Ihr Team eine Benachrichtigung mit allen Angaben. Unklare Fälle beantwortet ein Mensch."},
- {q:"Wie schnell ist realistisch?", a:"Die erste Reaktion geht innerhalb weniger Minuten raus, rund um die Uhr. Wie schnell danach ein Termin entsteht, hängt von Ihrem Kalender ab."}
+ {q:"Merkt der Interessent, dass die Antwort automatisch kommt?", a:"Wenn er genau hinschaut, ja, und das ist in Ordnung. Die Antwort nennt dein Unternehmen, bezieht sich auf die Anfrage und sagt, wie es weitergeht. Danach übernimmt ein Mensch."},
+ {q:"Was, wenn die Anfrage ungewöhnlich ist?", a:"Dann bekommt der Interessent eine Eingangsbestätigung und dein Team eine Benachrichtigung mit allen Angaben. Unklare Fälle beantwortet ein Mensch."},
+ {q:"Wie schnell ist realistisch?", a:"Die erste Reaktion geht innerhalb weniger Minuten raus, rund um die Uhr. Wie schnell danach ein Termin entsteht, hängt von deinem Kalender ab."}
 ];
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function href(slug){return slug==="speed-to-lead"?"#speed-to-lead":"#r-"+slug}
 
 /* ── Render ── */
 var groups = [];
@@ -531,7 +411,8 @@ $('#repFilter').innerHTML = '<button class="chip" type="button" aria-pressed="tr
 $('#repGroups').innerHTML = groups.map(function(g,i){
   var items = REP.filter(function(r){return r.g===g});
   return '<section class="rgroup" data-g="'+esc(g)+'" id="grp-'+i+'"><h2>'+esc(g)+' <small>'+items.length+'</small></h2><div class="rcards">'+items.map(function(r){
-    return '<a class="rcard" href="'+href(r.s)+'"><h3>'+esc(r.t)+'</h3><p>'+esc(r.d)+'</p><span class="more">Details ansehen <span aria-hidden="true">→</span></span></a>';
+    var body='<h3>'+esc(r.t)+'</h3><p>'+esc(r.d)+'</p>';
+    return r.s ? '<a class="rcard" href="#'+r.s+'">'+body+'<span class="more">Beispiel im Detail <span aria-hidden="true">→</span></span></a>' : '<article class="rcard">'+body+'</article>';
   }).join('')+'</div></section>';
 }).join('');
 function faq(el,list){
@@ -546,6 +427,7 @@ function applyFilter(g){
   currentFilter = g||"";
   $$('#repFilter .chip').forEach(function(c){c.setAttribute('aria-pressed', String(c.getAttribute('data-f')===currentFilter))});
   $$('#repGroups .rgroup').forEach(function(s){s.hidden = !!currentFilter && s.getAttribute('data-g')!==currentFilter});
+  if(typeof lenis!=='undefined' && lenis) lenis.resize();
   if(window.ScrollTrigger) ScrollTrigger.refresh();
 }
 var repFilter=$('#repFilter');
@@ -627,10 +509,10 @@ function intro(page){
 
 /* ── Router (eine Datei, mehrere Seiten) ── */
 var currentPage='use-cases';
-var TITLES={"use-cases":"Use Cases – Alle Automatisierungen im Überblick | Bot sei Dank","speed-to-lead":"Speed to Lead – Sekunden statt Stunden | Bot sei Dank"};
+var TITLES={"use-cases":"Use Cases – Beispiele, was sich automatisieren lässt | Bot sei Dank","anfragen-in-minuten-beantworten":"Anfragen in Minuten beantworten – Beispiel | Bot sei Dank"};
 /* Alte Adressen weiterleiten, damit gespeicherte Links nicht ins Leere laufen */
-var ALIAS={repertoire:'use-cases',angebote:'angebot','ki-automatisierung':'start','lead-reaktivierung':'use-cases','potenzial-check':'angebot',about:'ueber-mich',szenarien:'use-cases'};
-var JUMPS={'ueber-mich':'start','zwei-wege':'start',garantie:'start',systeme:'use-cases',ideen:'use-cases'};
+var ALIAS={'speed-to-lead':'anfragen-in-minuten-beantworten',systeme:'use-cases',repertoire:'use-cases',angebote:'angebot','ki-automatisierung':'start','lead-reaktivierung':'use-cases','potenzial-check':'angebot',about:'ueber-mich',szenarien:'use-cases'};
+var JUMPS={'ueber-mich':'start','zwei-wege':'start',garantie:'start',ideen:'use-cases'};
 /* Start, Angebot, Erstgespräch und Über mich liegen auf der neuen Startseite (index.html) */
 var HOME={start:'',angebot:'#angebot',erstgespraech:'#erstgespraech','ueber-mich':'#ueber-mich','zwei-wege':'#angebot',garantie:'#angebot'};
 function route(){
@@ -639,23 +521,23 @@ function route(){
   if(HOME.hasOwnProperty(h)){ location.replace('index.html'+HOME[h]); return; }
   var jump=null;
   if(JUMPS[h]){ jump=h; h=JUMPS[h]; }
-  var key=h, detail=null;
-  if(h.indexOf('r-')===0){ detail=REP.filter(function(r){return r.s===h.slice(2)})[0]; key=detail?'detail':'use-cases'; }
+  /* Bereich direkt anwählen, z. B. use-cases.html#buchhaltung (Verweise in der Fußzeile) */
+  var grp=GROUPS.filter(function(g){return g.s===h})[0];
+  if(grp){ pendingFilter=grp.n; h='use-cases'; jump='ideen'; }
+  var key=h;
+  if(h.indexOf('r-')===0) key='use-cases';   /* frühere Detailadressen führen zur Liste */
   if(!$('[data-page="'+key+'"]')) key='use-cases';
   currentPage=key;
   $$('.page').forEach(function(p){ p.hidden = p.getAttribute('data-page')!==key; });
-  if(detail){
-    $('#d-crumb').textContent=detail.t; $('#d-title').textContent=detail.t; $('#d-text').textContent=detail.d;
-    document.title=detail.t+' – '+detail.k+" | Bot sei Dank";
-  } else { document.title = TITLES[key]||TITLES['use-cases']; }
-  var navKey = jump==='ueber-mich' ? 'ueber-mich' : ((key==='speed-to-lead'||key==='detail') ? 'use-cases' : key);
+  document.title = TITLES[key]||TITLES['use-cases'];
+  var navKey = jump==='ueber-mich' ? 'ueber-mich' : (key==='anfragen-in-minuten-beantworten' ? 'use-cases' : key);
   $$('[data-nav]').forEach(function(a){ if(a.getAttribute('data-nav')===navKey) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
   if(key==='use-cases'){ applyFilter(pendingFilter||""); pendingFilter=null; }
   var page=$('[data-page="'+key+'"]');
   if(lenis) lenis.scrollTo(0,{immediate:true}); else window.scrollTo(0,0);
   if(hasG) ScrollTrigger.refresh();
   intro(page); pageMotion(page);
-  if(jump){ setTimeout(function(){ var t=document.getElementById(jump); if(!t) return; var y=t.getBoundingClientRect().top+window.scrollY-80; if(lenis) lenis.scrollTo(y); else window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); },60); }
+  if(jump){ setTimeout(function(){ var t=document.getElementById(jump); if(!t) return; if(lenis) lenis.resize(); /* Seitenhöhe neu messen, sonst bleibt der Sprung bei 0 */ var y=t.getBoundingClientRect().top+window.scrollY-80; if(lenis) lenis.scrollTo(y,{immediate:true,force:true}); else window.scrollTo(0,y); },120); }
 }
 document.addEventListener('click',function(e){
   var a=e.target.closest('a[href^="#"]'); if(!a) return;
