@@ -9,12 +9,7 @@ Statische Website ohne Build-Schritt beim Veröffentlichen. Header, Footer und d
 | `use-cases.html` | Use Cases: 30 Beispiele, sortiert nach Aufgabe (fünf Bereiche, Daten im Skript als `GROUPS` und `REP`), ohne Preise und ohne Produktnamen. Ein Beispiel hat eine Detailseite (`#anfragen-in-minuten-beantworten`). Bereiche direkt anwählbar, z. B. `use-cases.html#buchhaltung`. `#start`, `#angebot`, `#erstgespraech` und `#ueber-mich` leiten auf die Startseite. |
 | `bewertung/index.html` | Bewertungsseite `/bewertung/` mit Links zu den Bewertungsportalen. |
 | `ablauf-sprint.html` | 8-Wochen-Programm „Zeitfresser finden und abschaffen“ (6.000 €, zwei Raten nach Ergebnis) |
-| `lead-revenue-system.html` | Paket aus drei Systemen (9.900 € + 1.790 €/Monat, live in 12 Wochen) |
-| `leadblitz-60.html` | System: KI-Rückruf in 60 Sekunden (4.900 € + 790 €/Monat) |
-| `anrufwaechter.html` | System: KI-Telefonassistent (3.900 € + 590 €/Monat) |
-| `reaktivierung.html` | System: ReaktivierungsBlitz (2.900 € + optional 490 €/Monat) |
-| `followup.html` | System: FollowUpHero (3.900 € + 690 €/Monat) |
-| `befund-brief.html` | System: Befund-Brief, Warteliste (4.900 € + 990 €/Monat) |
+| `lead-revenue-system.html`, `leadblitz-60.html`, `anrufwaechter.html`, `reaktivierung.html`, `followup.html`, `befund-brief.html` | Frühere Produktseiten, jetzt nur noch Weiterleitungen auf `use-cases.html` (alte Links und Anzeigen laufen nicht ins Leere). Keine Produktnamen, keine Paketpreise mehr. |
 
 ## Angebotslogik
 Die beiden Wege stehen ausführlich im Baustein `tools/partials/angebot.html` (Angebotsseite) und kompakt direkt in `index.html` (Abschnitt `#angebot`, Garantie in `#garantie`). Nach Änderungen `python3 tools/layout.py` ausführen und die übrigen Seiten prüfen (use-cases.html, ablauf-sprint.html, häufige Fragen).
