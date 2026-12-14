@@ -136,7 +136,11 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
 .weg>:nth-last-child(2){margin-bottom:1.8em}
 
 /* 8 Über mich */
-.me{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,6vw,110px);align-items:start}
+.me{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,6vw,110px);align-items:center;align-content:center}
+.me-f{position:relative;justify-self:center;width:min(100%,56vh);aspect-ratio:4/5;margin:0}
+.me-f::before{content:"";position:absolute;inset:6% -4% -4% 6%;border-radius:36px;background:linear-gradient(165deg,var(--ink),color-mix(in srgb,var(--acc) 78%,var(--ink)))}
+.me-f img{position:relative;display:block;width:100%;height:100%;object-fit:cover;border-radius:36px;box-shadow:0 40px 70px -40px var(--ink)}
+.me h2{margin-bottom:.5em}
 .me p{max-width:35em;color:var(--ink-3)}
 .me ul{list-style:none;padding:0;margin:1.3em 0}
 .me li{padding:.62em 0 .62em 1.8em;border-top:1px solid var(--line);position:relative}
@@ -153,6 +157,7 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
   .flow[data-mode=hand]::after{transform:scaleY(0)}
   .flow li::before{top:.45em;left:-30px}
   .lvl,.drei,.gain,.wege,.me,.faqw,.book{grid-template-columns:1fr}
+  .me{gap:44px}.me-f::before{inset:5% -3% -3% 5%}
   .lvl div{padding:1em 0;border-top:1px solid var(--line)}
   .drei{gap:10px}
   .chk{grid-template-columns:1fr}
@@ -336,8 +341,9 @@ window.AWA_CAL_UI={theme:'light',cssVarsPerTheme:{light:{'cal-brand':'#241E4E','
 
 <!-- 9 · Vertrauen -->
 <section class="sec me blk" id="ueber-mich">
-  <h2 class="big">Technologie soll befreien, nicht auslaugen.</h2>
+  <figure class="me-f"><img src="assets/alina.webp" alt="Alina Nath" width="640" height="800" loading="lazy" decoding="async"></figure>
   <div>
+    <h2 class="big">Technologie soll befreien, nicht auslaugen.</h2>
     <p>Ich bin Alina, seit über fünf Jahren Softwareentwicklerin in der Industrieautomation. Von dort bringe ich meine Arbeitsweise mit: erst messen, dann umbauen, dann mit echten Fällen testen.</p>
     <ul><li>Keine Agentur, kein Ticket-System, keine wechselnden Ansprechpartner</li><li>Du arbeitest direkt mit mir, von der ersten Analyse bis zur Übergabe</li><li>Aus Essen, für Betriebe in ganz Deutschland</li></ul>
   </div>
